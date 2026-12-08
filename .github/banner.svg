@@ -14,5 +14,5 @@ text{font-variant-ligatures:none;font-feature-settings:'liga' 0,'clig' 0}
 <text x="180" y="94" font-family="'Pixelify Sans', monospace" font-size="36" fill="#f4f1ea">mcp-<tspan fill="#05f5ff">server</tspan><tspan class="cur" fill="#05f5ff">_</tspan></text>
 <text x="180" y="128" font-family="'Space Grotesk', monospace" font-size="16" fill="#f4f1ea" fill-opacity="0.82">An MCP server that lets AI assistants query and analyse</text>
 <text x="180" y="150" font-family="'Space Grotesk', monospace" font-size="16" fill="#f4f1ea" fill-opacity="0.82">street lighting, water and gas meters stored in MongoDB.</text>
-<text x="180" y="190" font-family="'Departure Mono', monospace" font-size="11.5" letter-spacing="2.2" fill="#9a98a8">13 TOOLS <tspan fill="#05f5ff">/</tspan> TYPESCRIPT <tspan fill="#05f5ff">/</tspan> MONGODB <tspan fill="#05f5ff">/</tspan> STDIO</text>
+<text x="180" y="190" font-family="'Departure Mono', monospace" font-size="11.5" letter-spacing="2.2" fill="#9a98a8">12 TOOLS <tspan fill="#05f5ff">/</tspan> TYPESCRIPT <tspan fill="#05f5ff">/</tspan> MONGODB TIME SERIES <tspan fill="#05f5ff">/</tspan> STDIO</text>
 </svg>
