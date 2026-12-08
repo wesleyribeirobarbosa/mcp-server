@@ -18,7 +18,7 @@
     "start": "node dist/index.js",
     "dev": "tsx src/index.ts",
     "seed": "tsx src/seed/cli.ts",
-    "inspect": "npm run build && npx @modelcontextprotocol/inspector node dist/index.js",
+    "inspect": "npm run build && npx @modelcontextprotocol/inspector -e MONGO_URI=${MONGO_URI:-mongodb://localhost:27017} -e MONGO_DB=${MONGO_DB:-smart_city} node dist/index.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "format": "prettier --write .",
