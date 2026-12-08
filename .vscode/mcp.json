@@ -1,23 +1,18 @@
 {
-    "inputs": [
-        {
-            "type": "promptString",
-            "id": "mongo-uri",
-            "description": "MongoDB Connection URI",
-            "default": "mongodb://cursor-mcp-client:cursor-mcp-password@localhost:27017/smart_city_iot?authSource=admin"
-        }
-    ],
-    "servers": {
-        "smart-city": {
-            "type": "stdio",
-            "command": "node",
-            "args": [
-                "ABSOLUTE_PATH_TO_SERVER/dist/server.js"
-            ],
-            "env": {
-                "MONGO_URI": "${input:mongo-uri}",
-                "READ_ONLY": "false"
-            }
-        }
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "mongo-uri",
+      "description": "MongoDB connection string (read-only user is enough)",
+      "default": "mongodb://mcp_reader:mcp_reader@localhost:27017/?authSource=admin"
     }
+  ],
+  "servers": {
+    "smart-city": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/dist/index.js"],
+      "env": { "MONGO_URI": "${input:mongo-uri}", "MONGO_DB": "smart_city" }
+    }
+  }
 }

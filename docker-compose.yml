@@ -1,0 +1,23 @@
+# Local MongoDB for the MCP server.
+#   docker compose up -d
+#   MONGO_URI=mongodb://admin:admin@localhost:27017 npm run seed
+# The server itself connects with the read-only user created by docker/mongo-init.js.
+services:
+  mongo:
+    image: mongo:8
+    ports:
+      - '27017:27017'
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: admin
+    volumes:
+      - mongo-data:/data/db
+      - ./docker/mongo-init.js:/docker-entrypoint-initdb.d/mongo-init.js:ro
+    healthcheck:
+      test: ['CMD', 'mongosh', '--quiet', '--eval', 'db.adminCommand("ping").ok']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  mongo-data:
